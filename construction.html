@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Construction — SproutBox</title>
+    <meta
+      name="description"
+      content="Examine the initial multi-layer construction of SproutBox and the future development plan for integrated seed-and-nutrient sheets."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="page-curtain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-mark" aria-label="SproutBox Home">SPROUTBOX</a>
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">Our Story</a>
+          <a href="how-it-works.html" class="nav-link">How It Works</a>
+          <a href="construction.html" class="nav-link" aria-current="page">Construction</a>
+          <a href="impact.html" class="nav-link">Our Impact</a>
+          <a href="future.html" class="nav-link">Future Vision</a>
+        </nav>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-navigation"
+          aria-label="Toggle navigation menu"
+          data-nav-toggle
+        >
+          <span>Menu</span>
+          <span class="nav-toggle-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+      <div class="reading-progress" aria-hidden="true"></div>
+    </header>
+
+    <div id="mobile-navigation" class="mobile-nav" aria-hidden="true" data-mobile-nav>
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link"><span>Home</span><span class="idx">01</span></a></li>
+        <li class="mobile-nav-item"><a href="about.html" class="mobile-nav-link"><span>Our Story</span><span class="idx">02</span></a></li>
+        <li class="mobile-nav-item"><a href="how-it-works.html" class="mobile-nav-link"><span>How It Works</span><span class="idx">03</span></a></li>
+        <li class="mobile-nav-item"><a href="construction.html" class="mobile-nav-link" aria-current="page"><span>Construction</span><span class="idx">04</span></a></li>
+        <li class="mobile-nav-item"><a href="impact.html" class="mobile-nav-link"><span>Our Impact</span><span class="idx">05</span></a></li>
+        <li class="mobile-nav-item"><a href="future.html" class="mobile-nav-link"><span>Future Vision</span><span class="idx">06</span></a></li>
+      </ul>
+      <p class="mobile-nav-foot">Imagine a container whose end starts a life.</p>
+    </div>
+
+    <main id="main-content">
+      <section class="page-hero theme-kraft">
+        <div class="container">
+          <div class="page-hero-layout">
+            <div>
+              <p class="editorial-kicker" data-reveal="fade">Chapter 03 <span class="meta-sep">·</span> Construction</p>
+              <h1 class="display-page" style="margin-top: 1rem;" data-reveal="lines">
+                Engineered with<br />a second purpose.
+              </h1>
+            </div>
+            <p class="lead-copy" data-reveal="fade">
+              Every layer inside SproutBox has a clear role: keeping goods dry and separated during delivery while preparing the container for its soil-bound afterlife.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Material Specimens Photo -->
+      <section class="band-sm theme-paper-light rule-bottom">
+        <div class="container">
+          <figure>
+            <div class="media-frame ratio-16-9" data-reveal="mask" data-fallback-label="Four raw SproutBox material specimens">
+              <img
+                src="assets/images/material-layers.jpg"
+                alt="Overhead view of corrugated kraft cardboard, thin barrier sheet, textured fertiliser paper, and botanical seeds on a ceramic tray"
+                loading="eager"
+                fetchpriority="high"
+                referrerpolicy="no-referrer"
+                width="1280"
+                height="720"
+              />
+            </div>
+            <figcaption class="figure-caption">
+              <strong>Fig. 07</strong> Left to right: outer corrugated kraft board, protective barrier sheet, fertiliser-paper layer, and botanical seed specimen.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Interactive Exploded-Layer Inspector -->
+      <section class="band theme-paper rule-bottom" data-layer-inspector>
+        <div class="container">
+          <div style="margin-bottom: 2rem;">
+            <p class="editorial-kicker">Interactive Cross-Section</p>
+            <h2 class="display-lg" style="margin-top: 0.65rem;" data-reveal="fade">
+              Exploded layer architecture.
+            </h2>
+          </div>
+
+          <div class="inspector-toolbar">
+            <div class="segmented-control" role="group" aria-label="View mode">
+              <button type="button" class="segmented-btn" data-view-mode="exploded" aria-pressed="true">
+                Exploded
+              </button>
+              <button type="button" class="segmented-btn" data-view-mode="assembled" aria-pressed="false">
+                Assembled
+              </button>
+            </div>
+
+            <div class="segmented-control" role="group" aria-label="Design generation">
+              <button type="button" class="segmented-btn" data-arch-mode="initial" aria-pressed="true">
+                Initial Design
+              </button>
+              <button type="button" class="segmented-btn" data-arch-mode="future" aria-pressed="false">
+                Future Concept
+              </button>
+            </div>
+          </div>
+
+          <div class="inspector-layout">
+            <div>
+              <div
+                class="exploded-stage"
+                data-view="exploded"
+                data-arch="initial"
+                aria-label="Interactive exploded diagram of SproutBox layers"
+              >
+                <div class="iso-stack">
+                  <div
+                    class="iso-layer iso-layer--kraft"
+                    data-layer="1"
+                    role="button"
+                    tabindex="0"
+                    aria-label="Layer 01: Outer cardboard structure"
+                  >
+                    <span class="iso-tag">01</span>
+                  </div>
+                  <div
+                    class="iso-layer iso-layer--barrier"
+                    data-layer="2"
+                    role="button"
+                    tabindex="0"
+                    aria-label="Layer 02: Thin protective cardboard barrier"
+                  >
+                    <span class="iso-tag">02</span>
+                  </div>
+                  <div
+                    class="iso-layer iso-layer--fertiliser"
+                    data-layer="3"
+                    role="button"
+                    tabindex="0"
+                    aria-label="Layer 03: Fertiliser-paper layer"
+                  >
+                    <span class="iso-tag">03</span>
+                  </div>
+                  <div
+                    class="iso-layer iso-layer--seeds"
+                    data-layer="4"
+                    role="button"
+                    tabindex="0"
+                    aria-label="Layer 04: Seeds"
+                  >
+                    <span class="iso-tag">04</span>
+                  </div>
+                </div>
+              </div>
+              <p class="figure-caption" data-stage-caption>
+                Initial design · 4-layer exploded view showing protective separation
+              </p>
+            </div>
+
+            <ul class="layer-list">
+              <li class="layer-item is-active" data-layer-item="1">
+                <button type="button" class="layer-trigger" aria-expanded="true">
+                  <span class="numeral-index">01</span>
+                  <span class="layer-name">Outer Cardboard Structure</span>
+                  <span class="layer-plus" aria-hidden="true">·</span>
+                </button>
+                <div class="layer-detail">
+                  Corrugated unbleached kraft cardboard providing compression resistance, edge protection, and primary structural strength throughout shipping and handling.
+                </div>
+              </li>
+
+              <li class="layer-item" data-layer-item="2">
+                <button type="button" class="layer-trigger" aria-expanded="false">
+                  <span class="numeral-index">02</span>
+                  <span class="layer-name">Protective Cardboard Barrier</span>
+                  <span class="layer-plus" aria-hidden="true">·</span>
+                </button>
+                <div class="layer-detail">
+                  A thin cardboard divider sitting between the packaged product and the planting layers to prevent direct contact, transfer of residue, or accidental damage during transport.
+                </div>
+              </li>
+
+              <li class="layer-item" data-layer-item="3">
+                <button type="button" class="layer-trigger" aria-expanded="false">
+                  <span class="numeral-index">03</span>
+                  <span class="layer-name" data-layer-title="3">Fertiliser-Paper Layer</span>
+                  <span class="layer-plus" aria-hidden="true">·</span>
+                </button>
+                <div class="layer-detail" data-layer-note="3">
+                  A separate sheet designed to release nutrients gradually when exposed to water after unpacking and placement in suitable soil.
+                </div>
+              </li>
+
+              <li class="layer-item" data-layer-item="4">
+                <button type="button" class="layer-trigger" aria-expanded="false">
+                  <span class="numeral-index">04</span>
+                  <span class="layer-name">Seeds</span>
+                  <span class="layer-plus" aria-hidden="true">·</span>
+                </button>
+                <div class="layer-detail">
+                  Selected plant seeds incorporated as part of the initial planting system, sheltered behind the protective barrier until placed in soil and watered under suitable conditions.
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Future 3D Model Insertion Slot -->
+      <section class="band theme-paper-warm rule-bottom">
+        <div class="container">
+          <div class="model-viewport-shell" data-reveal="fade">
+            <div class="model-viewport-header">
+              <span class="editorial-kicker">3D Structural Model Slot</span>
+              <span class="meta-line">GLB / GLTF CAD Assembly Ready</span>
+            </div>
+
+            <!-- FUTURE SPROUTBOX 3D MODEL WILL BE INSERTED HERE -->
+            <div
+              class="construction-3d-host"
+              data-sproutbox-stage="construction-viewer"
+              data-model-slot="sproutbox-construction"
+              data-model-format="glb/gltf"
+              role="region"
+              aria-label="Interactive 3D SproutBox construction viewer"
+            ></div>
+            <p class="construction-3d-hint">
+              Drag to orbit 360° <span class="meta-sep">·</span> Toggle Exploded / Assembled or Initial / Future above
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Initial Design vs Future Development Comparison -->
+      <section class="band theme-paper">
+        <div class="container">
+          <div style="max-width: 68ch; margin-bottom: 3rem;" data-reveal="fade">
+            <p class="editorial-kicker">Roadmap in Material Form</p>
+            <h2 class="display-lg" style="margin-top: 0.7rem; margin-bottom: 1rem;">
+              Initial design vs. future development plan.
+            </h2>
+            <p class="prose">
+              As SproutBox matures, we aim to move from separate layered components toward unified sheets combining seeds and nutrients—simplifying production and reducing assembly steps.
+            </p>
+          </div>
+
+          <div class="editorial-table-wrap" data-reveal="fade">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th scope="col">Aspect</th>
+                  <th scope="col">Initial Proposed Design</th>
+                  <th scope="col">Future Development Concept</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Internal Layers</td>
+                  <td>Separate fertiliser-paper sheet and discrete seeds behind a protective cardboard barrier.</td>
+                  <td>Integrated biodegradable sheets combining both seeds and nutrients into one component.</td>
+                </tr>
+                <tr>
+                  <td>Component Count</td>
+                  <td>Four distinct elements assembled inside the outer kraft structure.</td>
+                  <td>Fewer separate parts, streamlining assembly and cutting material handling steps.</td>
+                </tr>
+                <tr>
+                  <td>Product Protection</td>
+                  <td>Outer kraft shell plus thin barrier sheet prevents direct contact with delivered items.</td>
+                  <td>Continued separation barrier refined for moisture protection and diverse cargo weights.</td>
+                </tr>
+                <tr>
+                  <td>Status</td>
+                  <td>Foundational prototype concept documented in this publication.</td>
+                  <td>Planned research and development direction as SproutBox scales.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; align-items: center;">
+            <a href="impact.html" class="btn-editorial">Review impact &amp; challenges</a>
+            <a href="future.html" class="action-link">
+              <span>Read the full future vision</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html" class="footer-logo">SPROUTBOX</a>
+            <p class="footer-tagline">“Imagine a container whose end starts a life.”</p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Chapters</h2>
+            <nav class="footer-nav" aria-label="Footer navigation">
+              <a href="index.html">Home</a>
+              <a href="about.html">Our Story</a>
+              <a href="how-it-works.html">How It Works</a>
+              <a href="construction.html" aria-current="page">Construction</a>
+              <a href="impact.html">Our Impact</a>
+              <a href="future.html">Future Vision</a>
+            </nav>
+          </div>
+          <div>
+            <h2 class="footer-heading">About This Concept</h2>
+            <p class="footer-note">
+              SproutBox is an informational packaging concept exploring how biodegradable containers might carry seeds and nutrient-releasing layers to support plant growth after use. Making the World a Better Place.
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© SproutBox Concept Publication</span>
+          <span>Informational showcase · Not a commercial storefront</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/animations.js" defer></script>
+    <script type="module" src="assets/js/sproutbox-3d.js"></script>
+  </body>
+</html>

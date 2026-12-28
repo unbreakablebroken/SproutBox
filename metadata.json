@@ -1,0 +1,6 @@
+{
+  "name": "SproutBox",
+  "description": "Official informational multi-page website for SproutBox, a biodegradable packaging concept designed to protect products in transit and start a new life in suitable soil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
