@@ -1326,7 +1326,7 @@ function initHeroFilmStage(trackEl) {
       filmYaw + dragYaw,
       filmRoll
     );
-    const scaleVal = isNarrow ? 0.86 : 1.32;
+    const scaleVal = isNarrow ? 0.74 : 1.08;
     activeObj.scale.setScalar(scaleVal);
 
     // 3. Lid Opening & Exploded Layer Kinematics
